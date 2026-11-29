@@ -1,11 +1,15 @@
 {
   "version": "0.7.13",
   "notes": "0.7.13: TUI 六点加载/情绪颜文字、/goal 接 agent 目标库、/update 进度框、TLA 全仓状态机修复",
-  "pub_date": "2026-11-28T15:26:54.923461Z",
+  "pub_date": "2026-11-29T05:32:19.571Z",
   "platforms": {
     "darwin-x86_64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFhDa0tRUi90a0QwSXFnTG5mellNU2ZNSEJCODVFVEJxMTJUSjlabmF6MEUvSmlCNlgxRWdkdzFWbVBsYU9kams2MC9Zd0hxNkIzT1R1My9zZFI2bDZiR0Y1d3JSY3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc0MjQ2CWZpbGU6Qm9sbG9vbi5hcHAudGFyLmd6CmdSbGw1QjNmT2tlbDJ5b29SUDdzNHJoRWFPMUIvUlZzdWFldzdXOVpVejd4TDZkcXlHQlNNTHpOY1lCc24vYTBGN1k1ZGtzZlE2a1dTdGZwL2RPYUNnPT0K",
       "url": "https://bolloon.cn/dl/Bolloon_0.7.13.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWFhDa0tRUi90a0tzZ1NPaWNJNm8xMkZEUVVoT0Izb25GekR3MmF2YTVPOC9kUzhCdEZqb2hLUlZENUJWdDBKMGtxNzRCckdRWjhUcjVxWm1YN25UeXNEWmR1TDg2S0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTMwMTE4CWZpbGU6Qm9sbG9vbl8wLjcuMTNfeDY0X2VuLVVTLm1zaQpXck5HWmpVMkJ6Y2lBMlRZMUJ4UURlZldWWk80Q2lsYWt1OVZLUEhoYXo3OGZ0RVg5dXJmREtCeWgzMm43UVVxemZDaUdEbzRlbEttcHJLb0s3Ry9Ddz09Cg==",
+      "url": "https://bolloon.cn/dl/Bolloon_0.7.13_x64_en-US.msi"
     }
   }
 }
